@@ -1,0 +1,26 @@
+{
+  "dataset": "tals/vitaminc (real Wikipedia revisions, SUPPORTS/REFUTES)",
+  "n_train_rows": 1086,
+  "n_train_pages": 251,
+  "train_accuracy": 0.6353591160220995,
+  "train_auroc": 0.6338228862973762,
+  "train_brier": 0.2189585550083454,
+  "n_bundles_verified": 859,
+  "heldout_page_disjoint_all_real": {
+    "n_rows": 1044,
+    "n_pages": 116,
+    "class_balance_supports_rate": 0.5871647509578544,
+    "accuracy": 0.5814176245210728,
+    "macro_f1": 0.429297673924057,
+    "auroc": 0.5551204944682686,
+    "brier": 0.25341359189174073
+  },
+  "heldout_859_bundles_primary_pair": {
+    "n_bundles": 859,
+    "n_pages": 39,
+    "accuracy": 0.5576251455180442,
+    "macro_f1": 0.4106240069334104,
+    "auroc": 0.543540659292133,
+    "brier": 0.2619257675511436
+  }
+}

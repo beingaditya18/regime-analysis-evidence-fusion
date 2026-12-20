@@ -1,0 +1,147 @@
+{
+  "datasets": [
+    {
+      "dataset": "breast_cancer_wisconsin",
+      "K": 2,
+      "n_seeds": 10,
+      "drift": false,
+      "val_hull_diagnostic": {
+        "raw_bin_cov": 0.36000000000000004,
+        "wilson_bin_cov": 1.0,
+        "mean_hull_viol": 0.0014050899676504923,
+        "mean_hull_width": 0.1076618417194509
+      },
+      "test_aurc_cFP4": {
+        "CMCH": 0.03190158311530202,
+        "ContamHull_PBU": 0.02557738633846751,
+        "EpsContam_PA": 0.02650703371691506,
+        "GradedGate": 0.027651554702475472,
+        "SoftGate": 0.02686363823367648
+      },
+      "best_method": "ContamHull_PBU",
+      "delta_best_contam_minus_cmch": -0.006324196776834511,
+      "delta_best_gate_minus_cmch": -0.0050379448816255425
+    },
+    {
+      "dataset": "ionosphere",
+      "K": 2,
+      "n_seeds": 10,
+      "drift": false,
+      "val_hull_diagnostic": {
+        "raw_bin_cov": 0.28,
+        "wilson_bin_cov": 0.9800000000000001,
+        "mean_hull_viol": 0.009455727870627947,
+        "mean_hull_width": 0.20153063050468112
+      },
+      "test_aurc_cFP4": {
+        "CMCH": 0.0742828306516061,
+        "ContamHull_PBU": 0.071660112410088,
+        "EpsContam_PA": 0.07712773691494954,
+        "GradedGate": 0.07429327199188147,
+        "SoftGate": 0.07679125477012232
+      },
+      "best_method": "ContamHull_PBU",
+      "delta_best_contam_minus_cmch": -0.0026227182415180933,
+      "delta_best_gate_minus_cmch": 1.0441340275377242e-05
+    },
+    {
+      "dataset": "spambase",
+      "K": 2,
+      "n_seeds": 10,
+      "drift": false,
+      "val_hull_diagnostic": {
+        "raw_bin_cov": 0.5199999999999999,
+        "wilson_bin_cov": 0.8400000000000001,
+        "mean_hull_viol": 0.03234875728509703,
+        "mean_hull_width": 0.3224998514532408
+      },
+      "test_aurc_cFP4": {
+        "CMCH": 0.053506073474137786,
+        "ContamHull_PBU": 0.059375431209696475,
+        "EpsContam_PA": 0.053631416337328056,
+        "GradedGate": 0.05264803806242008,
+        "SoftGate": 0.05543140407531273
+      },
+      "best_method": "GradedGate",
+      "delta_best_contam_minus_cmch": 0.00012534286319026977,
+      "delta_best_gate_minus_cmch": -0.0008580354117177086
+    },
+    {
+      "dataset": "satimage_clean",
+      "K": 6,
+      "n_seeds": 10,
+      "drift": false,
+      "val_hull_diagnostic": {
+        "raw_bin_cov": 0.6833333333333333,
+        "wilson_bin_cov": 0.7766666666666666,
+        "mean_hull_viol": 0.012113801315571332,
+        "mean_hull_width": 0.029555158026566754
+      },
+      "test_aurc_cFP4": {
+        "CMCH": 0.026587451359408303,
+        "ContamHull_PBU": 0.030122790799730514,
+        "EpsContam_PA": 0.02714838328655756,
+        "GradedGate": 0.027212893266934053,
+        "SoftGate": 0.044412383497278184
+      },
+      "best_method": "CMCH",
+      "delta_best_contam_minus_cmch": 0.0005609319271492573,
+      "delta_best_gate_minus_cmch": 0.0006254419075257499
+    },
+    {
+      "dataset": "satimage_cluster_drift",
+      "K": 6,
+      "n_seeds": 10,
+      "drift": true,
+      "val_hull_diagnostic": {
+        "raw_bin_cov": 0.7016666666666667,
+        "wilson_bin_cov": 0.79,
+        "mean_hull_viol": 0.010977466363850715,
+        "mean_hull_width": 0.049241977517735305
+      },
+      "test_aurc_cFP4": {
+        "CMCH": 0.035824266282994933,
+        "ContamHull_PBU": 0.03815323584272455,
+        "EpsContam_PA": 0.038306817131723694,
+        "GradedGate": 0.03816429643114875,
+        "SoftGate": 0.0459550287409096
+      },
+      "best_method": "CMCH",
+      "delta_best_contam_minus_cmch": 0.002328969559729617,
+      "delta_best_gate_minus_cmch": 0.0023400301481538155
+    },
+    {
+      "dataset": "vitaminc_multidoc",
+      "K": 2,
+      "n_seeds": 10,
+      "drift": false,
+      "n_bundles": 30231,
+      "val_hull_diagnostic": {
+        "raw_bin_cov": 0.0,
+        "wilson_bin_cov": 0.0,
+        "mean_hull_viol": 0.13719358914622423,
+        "mean_hull_width": 0.04008940291800428
+      },
+      "test_aurc_cFP4": {
+        "CMCH": 0.6492243465377286,
+        "ContamHull_PBU": 0.7567642738341842,
+        "EpsContam_PA": 0.6491998659211545,
+        "GradedGate": 0.7910651240424339,
+        "SoftGate": 0.7367287329371077
+      },
+      "best_method": "EpsContam_PA",
+      "delta_best_contam_minus_cmch": -2.4480616574118486e-05,
+      "delta_best_gate_minus_cmch": 0.08750438639937907
+    }
+  ],
+  "cross_dataset_spearman": {
+    "viol_vs_contam_minus_cmch": {
+      "rho": 0.4285714285714286,
+      "p": 0.3965014577259474
+    },
+    "viol_vs_gate_minus_cmch": {
+      "rho": 0.6,
+      "p": 0.20799999999999982
+    }
+  }
+}

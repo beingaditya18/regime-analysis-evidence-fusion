@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+title: "When Does Dependence-Aware Evidence Fusion Help? A Regime Analysis of Dependence Correction, Conflict Gating, and Credal Decision-Making"
+message: "If you use this software, benchmark suite, or canonical results, please cite this repository."
+type: software
+authors:
+  - family-names: Mandloi
+    given-names: Aditya
+    affiliation: "School of Data Science and Forecasting, Devi Ahilya Vishwavidyalaya (DAVV), Indore, India"
+  - family-names: Gupta
+    given-names: Ashok Kumar
+    affiliation: "School of Data Science and Forecasting, Devi Ahilya Vishwavidyalaya (DAVV), Indore, India"
+keywords:
+  - information fusion
+  - statistical dependence
+  - credal sets
+  - belief functions
+  - selective prediction
+  - asymmetric decision costs
+repository-code: "https://github.com/beingaditya18/regime-analysis-evidence-fusion"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-20"

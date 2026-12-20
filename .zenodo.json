@@ -1,0 +1,26 @@
+{
+  "title": "When Does Dependence-Aware Evidence Fusion Help? A Regime Analysis of Dependence Correction, Conflict Gating, and Credal Decision-Making",
+  "description": "Companion software, unit and theory tests, canonical JSON benchmark outputs, and publication-grade figures for the Information Sciences (Elsevier) submission on dependence-aware evidence pooling, conflict gating, and credal decision-making.",
+  "upload_type": "software",
+  "license": "MIT",
+  "access_right": "open",
+  "version": "1.0.0",
+  "keywords": [
+    "information fusion",
+    "statistical dependence",
+    "credal sets",
+    "belief functions",
+    "selective prediction",
+    "asymmetric decision costs"
+  ],
+  "creators": [
+    {
+      "name": "Mandloi, Aditya",
+      "affiliation": "School of Data Science and Forecasting, Devi Ahilya Vishwavidyalaya (DAVV), Indore, India"
+    },
+    {
+      "name": "Gupta, Ashok Kumar",
+      "affiliation": "School of Data Science and Forecasting, Devi Ahilya Vishwavidyalaya (DAVV), Indore, India"
+    }
+  ]
+}

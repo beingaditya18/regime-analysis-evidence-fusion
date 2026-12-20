@@ -1,0 +1,1505 @@
+{
+  "protocol": {
+    "delta": 0.05,
+    "gamma": 0.0,
+    "M_candidates": 4,
+    "candidates": [
+      "CMCH (xi=2)",
+      "SoftGate",
+      "EpsContam PA",
+      "Aggressive CMCH"
+    ],
+    "delta_bonf": 0.0125,
+    "n_pop": 200000,
+    "n_seeds": 200,
+    "n_cals": [
+      200,
+      500,
+      2000,
+      10000,
+      20000
+    ],
+    "c_fp": 4.0,
+    "loss_bound": "[0, 4.0]"
+  },
+  "regimes": {
+    "Beneficial (eps=0.00, selective)": {
+      "regime_type": "beneficial",
+      "pop_deltas": {
+        "CMCH (xi=2)": -0.012189499999999994,
+        "SoftGate": 0.022143750000000014,
+        "EpsContam PA": -0.020133499999999995,
+        "Aggressive CMCH": -0.011553499999999993
+      },
+      "pop_paired_stds": {
+        "CMCH (xi=2)": 0.5030605395370243,
+        "SoftGate": 0.5715614361101645,
+        "EpsContam PA": 0.5131994096313053,
+        "Aggressive CMCH": 0.5064118619292202
+      },
+      "best_candidate": "EpsContam PA",
+      "best_pop_delta": -0.020133499999999995,
+      "n_min_eb_theoretical": 14477,
+      "n_min_t_theoretical": 3266,
+      "by_ncal": {
+        "200": {
+          "HB_LTT": {
+            "harm_rate": 0.0,
+            "harm_ci95": [
+              0.0,
+              0.018275340355136237
+            ],
+            "switch_rate": 0.0,
+            "mean_pop_delta": 0.0
+          },
+          "EB_LTT": {
+            "harm_rate": 0.0,
+            "harm_ci95": [
+              0.0,
+              0.018275340355136237
+            ],
+            "switch_rate": 0.0,
+            "mean_pop_delta": 0.0
+          },
+          "PairedT_LTT": {
+            "harm_rate": 0.0,
+            "harm_ci95": [
+              0.0,
+              0.018275340355136237
+            ],
+            "switch_rate": 0.0,
+            "mean_pop_delta": 0.0
+          },
+          "Naive_ValMin": {
+            "harm_rate": 0.005,
+            "harm_ci95": [
+              0.00012658102786701825,
+              0.02754189845720562
+            ],
+            "switch_rate": 0.8,
+            "mean_pop_delta": -0.014247813749999996
+          }
+        },
+        "500": {
+          "HB_LTT": {
+            "harm_rate": 0.0,
+            "harm_ci95": [
+              0.0,
+              0.018275340355136237
+            ],
+            "switch_rate": 0.0,
+            "mean_pop_delta": 0.0
+          },
+          "EB_LTT": {
+            "harm_rate": 0.0,
+            "harm_ci95": [
+              0.0,
+              0.018275340355136237
+            ],
+            "switch_rate": 0.0,
+            "mean_pop_delta": 0.0
+          },
+          "PairedT_LTT": {
+            "harm_rate": 0.0,
+            "harm_ci95": [
+              0.0,
+              0.018275340355136237
+            ],
+            "switch_rate": 0.035,
+            "mean_pop_delta": -0.0007046724999999998
+          },
+          "Naive_ValMin": {
+            "harm_rate": 0.0,
+            "harm_ci95": [
+              0.0,
+              0.018275340355136237
+            ],
+            "switch_rate": 0.815,
+            "mean_pop_delta": -0.015671582499999996
+          }
+        },
+        "2000": {
+          "HB_LTT": {
+            "harm_rate": 0.0,
+            "harm_ci95": [
+              0.0,
+              0.018275340355136237
+            ],
+            "switch_rate": 0.0,
+            "mean_pop_delta": 0.0
+          },
+          "EB_LTT": {
+            "harm_rate": 0.0,
+            "harm_ci95": [
+              0.0,
+              0.018275340355136237
+            ],
+            "switch_rate": 0.0,
+            "mean_pop_delta": 0.0
+          },
+          "PairedT_LTT": {
+            "harm_rate": 0.0,
+            "harm_ci95": [
+              0.0,
+              0.018275340355136237
+            ],
+            "switch_rate": 0.36,
+            "mean_pop_delta": -0.007248059999999998
+          },
+          "Naive_ValMin": {
+            "harm_rate": 0.0,
+            "harm_ci95": [
+              0.0,
+              0.018275340355136237
+            ],
+            "switch_rate": 0.97,
+            "mean_pop_delta": -0.019529494999999997
+          }
+        },
+        "10000": {
+          "HB_LTT": {
+            "harm_rate": 0.0,
+            "harm_ci95": [
+              0.0,
+              0.018275340355136237
+            ],
+            "switch_rate": 0.0,
+            "mean_pop_delta": 0.0
+          },
+          "EB_LTT": {
+            "harm_rate": 0.0,
+            "harm_ci95": [
+              0.0,
+              0.018275340355136237
+            ],
+            "switch_rate": 0.14,
+            "mean_pop_delta": -0.002818689999999999
+          },
+          "PairedT_LTT": {
+            "harm_rate": 0.0,
+            "harm_ci95": [
+              0.0,
+              0.018275340355136237
+            ],
+            "switch_rate": 0.98,
+            "mean_pop_delta": -0.019730829999999998
+          },
+          "Naive_ValMin": {
+            "harm_rate": 0.0,
+            "harm_ci95": [
+              0.0,
+              0.018275340355136237
+            ],
+            "switch_rate": 1.0,
+            "mean_pop_delta": -0.020133499999999995
+          }
+        },
+        "20000": {
+          "HB_LTT": {
+            "harm_rate": 0.0,
+            "harm_ci95": [
+              0.0,
+              0.018275340355136237
+            ],
+            "switch_rate": 0.0,
+            "mean_pop_delta": 0.0
+          },
+          "EB_LTT": {
+            "harm_rate": 0.0,
+            "harm_ci95": [
+              0.0,
+              0.018275340355136237
+            ],
+            "switch_rate": 0.895,
+            "mean_pop_delta": -0.018019482499999996
+          },
+          "PairedT_LTT": {
+            "harm_rate": 0.0,
+            "harm_ci95": [
+              0.0,
+              0.018275340355136237
+            ],
+            "switch_rate": 1.0,
+            "mean_pop_delta": -0.020133499999999995
+          },
+          "Naive_ValMin": {
+            "harm_rate": 0.0,
+            "harm_ci95": [
+              0.0,
+              0.018275340355136237
+            ],
+            "switch_rate": 1.0,
+            "mean_pop_delta": -0.020133499999999995
+          }
+        }
+      }
+    },
+    "Beneficial (eps=0.05, selective)": {
+      "regime_type": "beneficial",
+      "pop_deltas": {
+        "CMCH (xi=2)": -0.008205749999999996,
+        "SoftGate": 0.029838750000000008,
+        "EpsContam PA": -0.013885749999999994,
+        "Aggressive CMCH": -0.006879999999999993
+      },
+      "pop_paired_stds": {
+        "CMCH (xi=2)": 0.49701439947299697,
+        "SoftGate": 0.5721245258951964,
+        "EpsContam PA": 0.507573281999871,
+        "Aggressive CMCH": 0.5000739105068169
+      },
+      "best_candidate": "EpsContam PA",
+      "best_pop_delta": -0.013885749999999994,
+      "n_min_eb_theoretical": 25374,
+      "n_min_t_theoretical": 6715,
+      "by_ncal": {
+        "200": {
+          "HB_LTT": {
+            "harm_rate": 0.0,
+            "harm_ci95": [
+              0.0,
+              0.018275340355136237
+            ],
+            "switch_rate": 0.0,
+            "mean_pop_delta": 0.0
+          },
+          "EB_LTT": {
+            "harm_rate": 0.0,
+            "harm_ci95": [
+              0.0,
+              0.018275340355136237
+            ],
+            "switch_rate": 0.0,
+            "mean_pop_delta": 0.0
+          },
+          "PairedT_LTT": {
+            "harm_rate": 0.0,
+            "harm_ci95": [
+              0.0,
+              0.018275340355136237
+            ],
+            "switch_rate": 0.0,
+            "mean_pop_delta": 0.0
+          },
+          "Naive_ValMin": {
+            "harm_rate": 0.0,
+            "harm_ci95": [
+              0.0,
+              0.018275340355136237
+            ],
+            "switch_rate": 0.59,
+            "mean_pop_delta": -0.006960019999999996
+          }
+        },
+        "500": {
+          "HB_LTT": {
+            "harm_rate": 0.0,
+            "harm_ci95": [
+              0.0,
+              0.018275340355136237
+            ],
+            "switch_rate": 0.0,
+            "mean_pop_delta": 0.0
+          },
+          "EB_LTT": {
+            "harm_rate": 0.0,
+            "harm_ci95": [
+              0.0,
+              0.018275340355136237
+            ],
+            "switch_rate": 0.0,
+            "mean_pop_delta": 0.0
+          },
+          "PairedT_LTT": {
+            "harm_rate": 0.0,
+            "harm_ci95": [
+              0.0,
+              0.018275340355136237
+            ],
+            "switch_rate": 0.02,
+            "mean_pop_delta": -0.0002777149999999999
+          },
+          "Naive_ValMin": {
+            "harm_rate": 0.0,
+            "harm_ci95": [
+              0.0,
+              0.018275340355136237
+            ],
+            "switch_rate": 0.73,
+            "mean_pop_delta": -0.009172882499999995
+          }
+        },
+        "2000": {
+          "HB_LTT": {
+            "harm_rate": 0.0,
+            "harm_ci95": [
+              0.0,
+              0.018275340355136237
+            ],
+            "switch_rate": 0.0,
+            "mean_pop_delta": 0.0
+          },
+          "EB_LTT": {
+            "harm_rate": 0.0,
+            "harm_ci95": [
+              0.0,
+              0.018275340355136237
+            ],
+            "switch_rate": 0.0,
+            "mean_pop_delta": 0.0
+          },
+          "PairedT_LTT": {
+            "harm_rate": 0.0,
+            "harm_ci95": [
+              0.0,
+              0.018275340355136237
+            ],
+            "switch_rate": 0.11,
+            "mean_pop_delta": -0.0014990324999999993
+          },
+          "Naive_ValMin": {
+            "harm_rate": 0.0,
+            "harm_ci95": [
+              0.0,
+              0.018275340355136237
+            ],
+            "switch_rate": 0.92,
+            "mean_pop_delta": -0.012490889999999992
+          }
+        },
+        "10000": {
+          "HB_LTT": {
+            "harm_rate": 0.0,
+            "harm_ci95": [
+              0.0,
+              0.018275340355136237
+            ],
+            "switch_rate": 0.0,
+            "mean_pop_delta": 0.0
+          },
+          "EB_LTT": {
+            "harm_rate": 0.0,
+            "harm_ci95": [
+              0.0,
+              0.018275340355136237
+            ],
+            "switch_rate": 0.005,
+            "mean_pop_delta": -6.942874999999997e-05
+          },
+          "PairedT_LTT": {
+            "harm_rate": 0.0,
+            "harm_ci95": [
+              0.0,
+              0.018275340355136237
+            ],
+            "switch_rate": 0.685,
+            "mean_pop_delta": -0.009511738749999993
+          },
+          "Naive_ValMin": {
+            "harm_rate": 0.0,
+            "harm_ci95": [
+              0.0,
+              0.018275340355136237
+            ],
+            "switch_rate": 1.0,
+            "mean_pop_delta": -0.013885749999999995
+          }
+        },
+        "20000": {
+          "HB_LTT": {
+            "harm_rate": 0.0,
+            "harm_ci95": [
+              0.0,
+              0.018275340355136237
+            ],
+            "switch_rate": 0.0,
+            "mean_pop_delta": 0.0
+          },
+          "EB_LTT": {
+            "harm_rate": 0.0,
+            "harm_ci95": [
+              0.0,
+              0.018275340355136237
+            ],
+            "switch_rate": 0.185,
+            "mean_pop_delta": -0.002568863749999999
+          },
+          "PairedT_LTT": {
+            "harm_rate": 0.0,
+            "harm_ci95": [
+              0.0,
+              0.018275340355136237
+            ],
+            "switch_rate": 0.95,
+            "mean_pop_delta": -0.013191462499999994
+          },
+          "Naive_ValMin": {
+            "harm_rate": 0.0,
+            "harm_ci95": [
+              0.0,
+              0.018275340355136237
+            ],
+            "switch_rate": 1.0,
+            "mean_pop_delta": -0.013885749999999995
+          }
+        }
+      }
+    },
+    "Beneficial: Full-Coverage (eps=0.05)": {
+      "regime_type": "beneficial",
+      "pop_deltas": {
+        "CMCH (xi=2)": -0.020155,
+        "SoftGate": -0.003755,
+        "EpsContam PA": -0.00444,
+        "Aggressive CMCH": -0.01979
+      },
+      "pop_paired_stds": {
+        "CMCH (xi=2)": 0.6661388704166522,
+        "SoftGate": 0.7712547401114437,
+        "EpsContam PA": 0.7484938794776067,
+        "Aggressive CMCH": 0.6751448992647245
+      },
+      "best_candidate": "CMCH (xi=2)",
+      "best_pop_delta": -0.020155,
+      "n_min_eb_theoretical": 19347,
+      "n_min_t_theoretical": 5490,
+      "by_ncal": {
+        "200": {
+          "HB_LTT": {
+            "harm_rate": 0.0,
+            "harm_ci95": [
+              0.0,
+              0.018275340355136237
+            ],
+            "switch_rate": 0.0,
+            "mean_pop_delta": 0.0
+          },
+          "EB_LTT": {
+            "harm_rate": 0.0,
+            "harm_ci95": [
+              0.0,
+              0.018275340355136237
+            ],
+            "switch_rate": 0.0,
+            "mean_pop_delta": 0.0
+          },
+          "PairedT_LTT": {
+            "harm_rate": 0.0,
+            "harm_ci95": [
+              0.0,
+              0.018275340355136237
+            ],
+            "switch_rate": 0.005,
+            "mean_pop_delta": -0.000100775
+          },
+          "Naive_ValMin": {
+            "harm_rate": 0.0,
+            "harm_ci95": [
+              0.0,
+              0.018275340355136237
+            ],
+            "switch_rate": 0.685,
+            "mean_pop_delta": -0.010744074999999999
+          }
+        },
+        "500": {
+          "HB_LTT": {
+            "harm_rate": 0.0,
+            "harm_ci95": [
+              0.0,
+              0.018275340355136237
+            ],
+            "switch_rate": 0.0,
+            "mean_pop_delta": 0.0
+          },
+          "EB_LTT": {
+            "harm_rate": 0.0,
+            "harm_ci95": [
+              0.0,
+              0.018275340355136237
+            ],
+            "switch_rate": 0.0,
+            "mean_pop_delta": 0.0
+          },
+          "PairedT_LTT": {
+            "harm_rate": 0.0,
+            "harm_ci95": [
+              0.0,
+              0.018275340355136237
+            ],
+            "switch_rate": 0.065,
+            "mean_pop_delta": -0.00114745
+          },
+          "Naive_ValMin": {
+            "harm_rate": 0.0,
+            "harm_ci95": [
+              0.0,
+              0.018275340355136237
+            ],
+            "switch_rate": 0.79,
+            "mean_pop_delta": -0.013873400000000001
+          }
+        },
+        "2000": {
+          "HB_LTT": {
+            "harm_rate": 0.0,
+            "harm_ci95": [
+              0.0,
+              0.018275340355136237
+            ],
+            "switch_rate": 0.0,
+            "mean_pop_delta": 0.0
+          },
+          "EB_LTT": {
+            "harm_rate": 0.0,
+            "harm_ci95": [
+              0.0,
+              0.018275340355136237
+            ],
+            "switch_rate": 0.0,
+            "mean_pop_delta": 0.0
+          },
+          "PairedT_LTT": {
+            "harm_rate": 0.0,
+            "harm_ci95": [
+              0.0,
+              0.018275340355136237
+            ],
+            "switch_rate": 0.185,
+            "mean_pop_delta": -0.0036284249999999994
+          },
+          "Naive_ValMin": {
+            "harm_rate": 0.0,
+            "harm_ci95": [
+              0.0,
+              0.018275340355136237
+            ],
+            "switch_rate": 0.9,
+            "mean_pop_delta": -0.017853225
+          }
+        },
+        "10000": {
+          "HB_LTT": {
+            "harm_rate": 0.0,
+            "harm_ci95": [
+              0.0,
+              0.018275340355136237
+            ],
+            "switch_rate": 0.0,
+            "mean_pop_delta": 0.0
+          },
+          "EB_LTT": {
+            "harm_rate": 0.0,
+            "harm_ci95": [
+              0.0,
+              0.018275340355136237
+            ],
+            "switch_rate": 0.045,
+            "mean_pop_delta": -0.00090515
+          },
+          "PairedT_LTT": {
+            "harm_rate": 0.0,
+            "harm_ci95": [
+              0.0,
+              0.018275340355136237
+            ],
+            "switch_rate": 0.755,
+            "mean_pop_delta": -0.015098400000000001
+          },
+          "Naive_ValMin": {
+            "harm_rate": 0.0,
+            "harm_ci95": [
+              0.0,
+              0.018275340355136237
+            ],
+            "switch_rate": 1.0,
+            "mean_pop_delta": -0.020014475000000004
+          }
+        },
+        "20000": {
+          "HB_LTT": {
+            "harm_rate": 0.0,
+            "harm_ci95": [
+              0.0,
+              0.018275340355136237
+            ],
+            "switch_rate": 0.0,
+            "mean_pop_delta": 0.0
+          },
+          "EB_LTT": {
+            "harm_rate": 0.0,
+            "harm_ci95": [
+              0.0,
+              0.018275340355136237
+            ],
+            "switch_rate": 0.455,
+            "mean_pop_delta": -0.009093875
+          },
+          "PairedT_LTT": {
+            "harm_rate": 0.0,
+            "harm_ci95": [
+              0.0,
+              0.018275340355136237
+            ],
+            "switch_rate": 0.99,
+            "mean_pop_delta": -0.019800150000000002
+          },
+          "Naive_ValMin": {
+            "harm_rate": 0.0,
+            "harm_ci95": [
+              0.0,
+              0.018275340355136237
+            ],
+            "switch_rate": 1.0,
+            "mean_pop_delta": -0.019999875000000004
+          }
+        }
+      }
+    },
+    "Near-Null (eps=0.15, selective)": {
+      "regime_type": "harmful",
+      "pop_deltas": {
+        "CMCH (xi=2)": 0.0028557500000000067,
+        "SoftGate": 0.04843375000000001,
+        "EpsContam PA": 0.001550000000000007,
+        "Aggressive CMCH": 0.004626750000000007
+      },
+      "pop_paired_stds": {
+        "CMCH (xi=2)": 0.4838675984514789,
+        "SoftGate": 0.5715002120939237,
+        "EpsContam PA": 0.49412176463053253,
+        "Aggressive CMCH": 0.4873331182592441
+      },
+      "best_candidate": "EpsContam PA",
+      "best_pop_delta": 0.001550000000000007,
+      "n_min_eb_theoretical": null,
+      "n_min_t_theoretical": null,
+      "by_ncal": {
+        "200": {
+          "HB_LTT": {
+            "harm_rate": 0.0,
+            "harm_ci95": [
+              0.0,
+              0.018275340355136237
+            ],
+            "switch_rate": 0.0,
+            "mean_pop_delta": 0.0
+          },
+          "EB_LTT": {
+            "harm_rate": 0.0,
+            "harm_ci95": [
+              0.0,
+              0.018275340355136237
+            ],
+            "switch_rate": 0.0,
+            "mean_pop_delta": 0.0
+          },
+          "PairedT_LTT": {
+            "harm_rate": 0.0,
+            "harm_ci95": [
+              0.0,
+              0.018275340355136237
+            ],
+            "switch_rate": 0.0,
+            "mean_pop_delta": 0.0
+          },
+          "Naive_ValMin": {
+            "harm_rate": 0.505,
+            "harm_ci95": [
+              0.4335866549750118,
+              0.5762629496829226
+            ],
+            "switch_rate": 0.505,
+            "mean_pop_delta": 0.0013902075000000035
+          }
+        },
+        "500": {
+          "HB_LTT": {
+            "harm_rate": 0.0,
+            "harm_ci95": [
+              0.0,
+              0.018275340355136237
+            ],
+            "switch_rate": 0.0,
+            "mean_pop_delta": 0.0
+          },
+          "EB_LTT": {
+            "harm_rate": 0.0,
+            "harm_ci95": [
+              0.0,
+              0.018275340355136237
+            ],
+            "switch_rate": 0.0,
+            "mean_pop_delta": 0.0
+          },
+          "PairedT_LTT": {
+            "harm_rate": 0.0,
+            "harm_ci95": [
+              0.0,
+              0.018275340355136237
+            ],
+            "switch_rate": 0.0,
+            "mean_pop_delta": 0.0
+          },
+          "Naive_ValMin": {
+            "harm_rate": 0.505,
+            "harm_ci95": [
+              0.4335866549750118,
+              0.5762629496829226
+            ],
+            "switch_rate": 0.505,
+            "mean_pop_delta": 0.0011208187500000035
+          }
+        },
+        "2000": {
+          "HB_LTT": {
+            "harm_rate": 0.0,
+            "harm_ci95": [
+              0.0,
+              0.018275340355136237
+            ],
+            "switch_rate": 0.0,
+            "mean_pop_delta": 0.0
+          },
+          "EB_LTT": {
+            "harm_rate": 0.0,
+            "harm_ci95": [
+              0.0,
+              0.018275340355136237
+            ],
+            "switch_rate": 0.0,
+            "mean_pop_delta": 0.0
+          },
+          "PairedT_LTT": {
+            "harm_rate": 0.005,
+            "harm_ci95": [
+              0.00012658102786701825,
+              0.02754189845720562
+            ],
+            "switch_rate": 0.005,
+            "mean_pop_delta": 7.750000000000036e-06
+          },
+          "Naive_ValMin": {
+            "harm_rate": 0.395,
+            "harm_ci95": [
+              0.3267649918050633,
+              0.4663964280265182
+            ],
+            "switch_rate": 0.395,
+            "mean_pop_delta": 0.0007428250000000028
+          }
+        },
+        "10000": {
+          "HB_LTT": {
+            "harm_rate": 0.0,
+            "harm_ci95": [
+              0.0,
+              0.018275340355136237
+            ],
+            "switch_rate": 0.0,
+            "mean_pop_delta": 0.0
+          },
+          "EB_LTT": {
+            "harm_rate": 0.0,
+            "harm_ci95": [
+              0.0,
+              0.018275340355136237
+            ],
+            "switch_rate": 0.0,
+            "mean_pop_delta": 0.0
+          },
+          "PairedT_LTT": {
+            "harm_rate": 0.0,
+            "harm_ci95": [
+              0.0,
+              0.018275340355136237
+            ],
+            "switch_rate": 0.0,
+            "mean_pop_delta": 0.0
+          },
+          "Naive_ValMin": {
+            "harm_rate": 0.385,
+            "harm_ci95": [
+              0.3172245253628676,
+              0.4562386927831452
+            ],
+            "switch_rate": 0.385,
+            "mean_pop_delta": 0.0006620375000000026
+          }
+        },
+        "20000": {
+          "HB_LTT": {
+            "harm_rate": 0.0,
+            "harm_ci95": [
+              0.0,
+              0.018275340355136237
+            ],
+            "switch_rate": 0.0,
+            "mean_pop_delta": 0.0
+          },
+          "EB_LTT": {
+            "harm_rate": 0.0,
+            "harm_ci95": [
+              0.0,
+              0.018275340355136237
+            ],
+            "switch_rate": 0.0,
+            "mean_pop_delta": 0.0
+          },
+          "PairedT_LTT": {
+            "harm_rate": 0.005,
+            "harm_ci95": [
+              0.00012658102786701825,
+              0.02754189845720562
+            ],
+            "switch_rate": 0.005,
+            "mean_pop_delta": 7.750000000000036e-06
+          },
+          "Naive_ValMin": {
+            "harm_rate": 0.24,
+            "harm_ci95": [
+              0.18257190389247274,
+              0.3053062856471396
+            ],
+            "switch_rate": 0.24,
+            "mean_pop_delta": 0.0003720000000000017
+          }
+        }
+      }
+    },
+    "Harmful: Random Detector (eps=0.50)": {
+      "regime_type": "harmful",
+      "pop_deltas": {
+        "CMCH (xi=2)": 0.04063025000000002,
+        "SoftGate": 0.11140975000000004,
+        "EpsContam PA": 0.053887000000000004,
+        "Aggressive CMCH": 0.044967
+      },
+      "pop_paired_stds": {
+        "CMCH (xi=2)": 0.4207231041012475,
+        "SoftGate": 0.5654675975446841,
+        "EpsContam PA": 0.4360181094747773,
+        "Aggressive CMCH": 0.4244252226185998
+      },
+      "best_candidate": "CMCH (xi=2)",
+      "best_pop_delta": 0.04063025000000002,
+      "n_min_eb_theoretical": null,
+      "n_min_t_theoretical": null,
+      "by_ncal": {
+        "200": {
+          "HB_LTT": {
+            "harm_rate": 0.0,
+            "harm_ci95": [
+              0.0,
+              0.018275340355136237
+            ],
+            "switch_rate": 0.0,
+            "mean_pop_delta": 0.0
+          },
+          "EB_LTT": {
+            "harm_rate": 0.0,
+            "harm_ci95": [
+              0.0,
+              0.018275340355136237
+            ],
+            "switch_rate": 0.0,
+            "mean_pop_delta": 0.0
+          },
+          "PairedT_LTT": {
+            "harm_rate": 0.0,
+            "harm_ci95": [
+              0.0,
+              0.018275340355136237
+            ],
+            "switch_rate": 0.0,
+            "mean_pop_delta": 0.0
+          },
+          "Naive_ValMin": {
+            "harm_rate": 0.06,
+            "harm_ci95": [
+              0.031383953893483446,
+              0.1024618313083245
+            ],
+            "switch_rate": 0.06,
+            "mean_pop_delta": 0.0026366662500000005
+          }
+        },
+        "500": {
+          "HB_LTT": {
+            "harm_rate": 0.0,
+            "harm_ci95": [
+              0.0,
+              0.018275340355136237
+            ],
+            "switch_rate": 0.0,
+            "mean_pop_delta": 0.0
+          },
+          "EB_LTT": {
+            "harm_rate": 0.0,
+            "harm_ci95": [
+              0.0,
+              0.018275340355136237
+            ],
+            "switch_rate": 0.0,
+            "mean_pop_delta": 0.0
+          },
+          "PairedT_LTT": {
+            "harm_rate": 0.0,
+            "harm_ci95": [
+              0.0,
+              0.018275340355136237
+            ],
+            "switch_rate": 0.0,
+            "mean_pop_delta": 0.0
+          },
+          "Naive_ValMin": {
+            "harm_rate": 0.005,
+            "harm_ci95": [
+              0.00012658102786701825,
+              0.02754189845720562
+            ],
+            "switch_rate": 0.005,
+            "mean_pop_delta": 0.0002031512500000001
+          }
+        },
+        "2000": {
+          "HB_LTT": {
+            "harm_rate": 0.0,
+            "harm_ci95": [
+              0.0,
+              0.018275340355136237
+            ],
+            "switch_rate": 0.0,
+            "mean_pop_delta": 0.0
+          },
+          "EB_LTT": {
+            "harm_rate": 0.0,
+            "harm_ci95": [
+              0.0,
+              0.018275340355136237
+            ],
+            "switch_rate": 0.0,
+            "mean_pop_delta": 0.0
+          },
+          "PairedT_LTT": {
+            "harm_rate": 0.0,
+            "harm_ci95": [
+              0.0,
+              0.018275340355136237
+            ],
+            "switch_rate": 0.0,
+            "mean_pop_delta": 0.0
+          },
+          "Naive_ValMin": {
+            "harm_rate": 0.0,
+            "harm_ci95": [
+              0.0,
+              0.018275340355136237
+            ],
+            "switch_rate": 0.0,
+            "mean_pop_delta": 0.0
+          }
+        },
+        "10000": {
+          "HB_LTT": {
+            "harm_rate": 0.0,
+            "harm_ci95": [
+              0.0,
+              0.018275340355136237
+            ],
+            "switch_rate": 0.0,
+            "mean_pop_delta": 0.0
+          },
+          "EB_LTT": {
+            "harm_rate": 0.0,
+            "harm_ci95": [
+              0.0,
+              0.018275340355136237
+            ],
+            "switch_rate": 0.0,
+            "mean_pop_delta": 0.0
+          },
+          "PairedT_LTT": {
+            "harm_rate": 0.0,
+            "harm_ci95": [
+              0.0,
+              0.018275340355136237
+            ],
+            "switch_rate": 0.0,
+            "mean_pop_delta": 0.0
+          },
+          "Naive_ValMin": {
+            "harm_rate": 0.0,
+            "harm_ci95": [
+              0.0,
+              0.018275340355136237
+            ],
+            "switch_rate": 0.0,
+            "mean_pop_delta": 0.0
+          }
+        },
+        "20000": {
+          "HB_LTT": {
+            "harm_rate": 0.0,
+            "harm_ci95": [
+              0.0,
+              0.018275340355136237
+            ],
+            "switch_rate": 0.0,
+            "mean_pop_delta": 0.0
+          },
+          "EB_LTT": {
+            "harm_rate": 0.0,
+            "harm_ci95": [
+              0.0,
+              0.018275340355136237
+            ],
+            "switch_rate": 0.0,
+            "mean_pop_delta": 0.0
+          },
+          "PairedT_LTT": {
+            "harm_rate": 0.0,
+            "harm_ci95": [
+              0.0,
+              0.018275340355136237
+            ],
+            "switch_rate": 0.0,
+            "mean_pop_delta": 0.0
+          },
+          "Naive_ValMin": {
+            "harm_rate": 0.0,
+            "harm_ci95": [
+              0.0,
+              0.018275340355136237
+            ],
+            "switch_rate": 0.0,
+            "mean_pop_delta": 0.0
+          }
+        }
+      }
+    },
+    "Harmful: Inverted Detector (eps=0.90)": {
+      "regime_type": "harmful",
+      "pop_deltas": {
+        "CMCH (xi=2)": 0.08627425000000002,
+        "SoftGate": 0.18878700000000004,
+        "EpsContam PA": 0.116952,
+        "Aggressive CMCH": 0.09353049999999999
+      },
+      "pop_paired_stds": {
+        "CMCH (xi=2)": 0.31465522612296487,
+        "SoftGate": 0.5269402309190624,
+        "EpsContam PA": 0.3312237585709865,
+        "Aggressive CMCH": 0.31837207379674
+      },
+      "best_candidate": "CMCH (xi=2)",
+      "best_pop_delta": 0.08627425000000002,
+      "n_min_eb_theoretical": null,
+      "n_min_t_theoretical": null,
+      "by_ncal": {
+        "200": {
+          "HB_LTT": {
+            "harm_rate": 0.0,
+            "harm_ci95": [
+              0.0,
+              0.018275340355136237
+            ],
+            "switch_rate": 0.0,
+            "mean_pop_delta": 0.0
+          },
+          "EB_LTT": {
+            "harm_rate": 0.0,
+            "harm_ci95": [
+              0.0,
+              0.018275340355136237
+            ],
+            "switch_rate": 0.0,
+            "mean_pop_delta": 0.0
+          },
+          "PairedT_LTT": {
+            "harm_rate": 0.0,
+            "harm_ci95": [
+              0.0,
+              0.018275340355136237
+            ],
+            "switch_rate": 0.0,
+            "mean_pop_delta": 0.0
+          },
+          "Naive_ValMin": {
+            "harm_rate": 0.005,
+            "harm_ci95": [
+              0.00012658102786701825,
+              0.02754189845720562
+            ],
+            "switch_rate": 0.005,
+            "mean_pop_delta": 0.00043137125000000014
+          }
+        },
+        "500": {
+          "HB_LTT": {
+            "harm_rate": 0.0,
+            "harm_ci95": [
+              0.0,
+              0.018275340355136237
+            ],
+            "switch_rate": 0.0,
+            "mean_pop_delta": 0.0
+          },
+          "EB_LTT": {
+            "harm_rate": 0.0,
+            "harm_ci95": [
+              0.0,
+              0.018275340355136237
+            ],
+            "switch_rate": 0.0,
+            "mean_pop_delta": 0.0
+          },
+          "PairedT_LTT": {
+            "harm_rate": 0.0,
+            "harm_ci95": [
+              0.0,
+              0.018275340355136237
+            ],
+            "switch_rate": 0.0,
+            "mean_pop_delta": 0.0
+          },
+          "Naive_ValMin": {
+            "harm_rate": 0.0,
+            "harm_ci95": [
+              0.0,
+              0.018275340355136237
+            ],
+            "switch_rate": 0.0,
+            "mean_pop_delta": 0.0
+          }
+        },
+        "2000": {
+          "HB_LTT": {
+            "harm_rate": 0.0,
+            "harm_ci95": [
+              0.0,
+              0.018275340355136237
+            ],
+            "switch_rate": 0.0,
+            "mean_pop_delta": 0.0
+          },
+          "EB_LTT": {
+            "harm_rate": 0.0,
+            "harm_ci95": [
+              0.0,
+              0.018275340355136237
+            ],
+            "switch_rate": 0.0,
+            "mean_pop_delta": 0.0
+          },
+          "PairedT_LTT": {
+            "harm_rate": 0.0,
+            "harm_ci95": [
+              0.0,
+              0.018275340355136237
+            ],
+            "switch_rate": 0.0,
+            "mean_pop_delta": 0.0
+          },
+          "Naive_ValMin": {
+            "harm_rate": 0.0,
+            "harm_ci95": [
+              0.0,
+              0.018275340355136237
+            ],
+            "switch_rate": 0.0,
+            "mean_pop_delta": 0.0
+          }
+        },
+        "10000": {
+          "HB_LTT": {
+            "harm_rate": 0.0,
+            "harm_ci95": [
+              0.0,
+              0.018275340355136237
+            ],
+            "switch_rate": 0.0,
+            "mean_pop_delta": 0.0
+          },
+          "EB_LTT": {
+            "harm_rate": 0.0,
+            "harm_ci95": [
+              0.0,
+              0.018275340355136237
+            ],
+            "switch_rate": 0.0,
+            "mean_pop_delta": 0.0
+          },
+          "PairedT_LTT": {
+            "harm_rate": 0.0,
+            "harm_ci95": [
+              0.0,
+              0.018275340355136237
+            ],
+            "switch_rate": 0.0,
+            "mean_pop_delta": 0.0
+          },
+          "Naive_ValMin": {
+            "harm_rate": 0.0,
+            "harm_ci95": [
+              0.0,
+              0.018275340355136237
+            ],
+            "switch_rate": 0.0,
+            "mean_pop_delta": 0.0
+          }
+        },
+        "20000": {
+          "HB_LTT": {
+            "harm_rate": 0.0,
+            "harm_ci95": [
+              0.0,
+              0.018275340355136237
+            ],
+            "switch_rate": 0.0,
+            "mean_pop_delta": 0.0
+          },
+          "EB_LTT": {
+            "harm_rate": 0.0,
+            "harm_ci95": [
+              0.0,
+              0.018275340355136237
+            ],
+            "switch_rate": 0.0,
+            "mean_pop_delta": 0.0
+          },
+          "PairedT_LTT": {
+            "harm_rate": 0.0,
+            "harm_ci95": [
+              0.0,
+              0.018275340355136237
+            ],
+            "switch_rate": 0.0,
+            "mean_pop_delta": 0.0
+          },
+          "Naive_ValMin": {
+            "harm_rate": 0.0,
+            "harm_ci95": [
+              0.0,
+              0.018275340355136237
+            ],
+            "switch_rate": 0.0,
+            "mean_pop_delta": 0.0
+          }
+        }
+      }
+    },
+    "Harmful: Zero Conflict (pi=0.00)": {
+      "regime_type": "harmful",
+      "pop_deltas": {
+        "CMCH (xi=2)": 0.029919,
+        "SoftGate": 0.0967025,
+        "EpsContam PA": 0.04060375,
+        "Aggressive CMCH": 0.03236125000000001
+      },
+      "pop_paired_stds": {
+        "CMCH (xi=2)": 0.16802691630873615,
+        "SoftGate": 0.3182440225519396,
+        "EpsContam PA": 0.18181567113598557,
+        "Aggressive CMCH": 0.1715173725588255
+      },
+      "best_candidate": "CMCH (xi=2)",
+      "best_pop_delta": 0.029919,
+      "n_min_eb_theoretical": null,
+      "n_min_t_theoretical": null,
+      "by_ncal": {
+        "200": {
+          "HB_LTT": {
+            "harm_rate": 0.0,
+            "harm_ci95": [
+              0.0,
+              0.018275340355136237
+            ],
+            "switch_rate": 0.0,
+            "mean_pop_delta": 0.0
+          },
+          "EB_LTT": {
+            "harm_rate": 0.0,
+            "harm_ci95": [
+              0.0,
+              0.018275340355136237
+            ],
+            "switch_rate": 0.0,
+            "mean_pop_delta": 0.0
+          },
+          "PairedT_LTT": {
+            "harm_rate": 0.0,
+            "harm_ci95": [
+              0.0,
+              0.018275340355136237
+            ],
+            "switch_rate": 0.0,
+            "mean_pop_delta": 0.0
+          },
+          "Naive_ValMin": {
+            "harm_rate": 0.015,
+            "harm_ci95": [
+              0.003104107621553509,
+              0.0432082819177126
+            ],
+            "switch_rate": 0.015,
+            "mean_pop_delta": 0.00050220875
+          }
+        },
+        "500": {
+          "HB_LTT": {
+            "harm_rate": 0.0,
+            "harm_ci95": [
+              0.0,
+              0.018275340355136237
+            ],
+            "switch_rate": 0.0,
+            "mean_pop_delta": 0.0
+          },
+          "EB_LTT": {
+            "harm_rate": 0.0,
+            "harm_ci95": [
+              0.0,
+              0.018275340355136237
+            ],
+            "switch_rate": 0.0,
+            "mean_pop_delta": 0.0
+          },
+          "PairedT_LTT": {
+            "harm_rate": 0.0,
+            "harm_ci95": [
+              0.0,
+              0.018275340355136237
+            ],
+            "switch_rate": 0.0,
+            "mean_pop_delta": 0.0
+          },
+          "Naive_ValMin": {
+            "harm_rate": 0.0,
+            "harm_ci95": [
+              0.0,
+              0.018275340355136237
+            ],
+            "switch_rate": 0.0,
+            "mean_pop_delta": 0.0
+          }
+        },
+        "2000": {
+          "HB_LTT": {
+            "harm_rate": 0.0,
+            "harm_ci95": [
+              0.0,
+              0.018275340355136237
+            ],
+            "switch_rate": 0.0,
+            "mean_pop_delta": 0.0
+          },
+          "EB_LTT": {
+            "harm_rate": 0.0,
+            "harm_ci95": [
+              0.0,
+              0.018275340355136237
+            ],
+            "switch_rate": 0.0,
+            "mean_pop_delta": 0.0
+          },
+          "PairedT_LTT": {
+            "harm_rate": 0.0,
+            "harm_ci95": [
+              0.0,
+              0.018275340355136237
+            ],
+            "switch_rate": 0.0,
+            "mean_pop_delta": 0.0
+          },
+          "Naive_ValMin": {
+            "harm_rate": 0.0,
+            "harm_ci95": [
+              0.0,
+              0.018275340355136237
+            ],
+            "switch_rate": 0.0,
+            "mean_pop_delta": 0.0
+          }
+        },
+        "10000": {
+          "HB_LTT": {
+            "harm_rate": 0.0,
+            "harm_ci95": [
+              0.0,
+              0.018275340355136237
+            ],
+            "switch_rate": 0.0,
+            "mean_pop_delta": 0.0
+          },
+          "EB_LTT": {
+            "harm_rate": 0.0,
+            "harm_ci95": [
+              0.0,
+              0.018275340355136237
+            ],
+            "switch_rate": 0.0,
+            "mean_pop_delta": 0.0
+          },
+          "PairedT_LTT": {
+            "harm_rate": 0.0,
+            "harm_ci95": [
+              0.0,
+              0.018275340355136237
+            ],
+            "switch_rate": 0.0,
+            "mean_pop_delta": 0.0
+          },
+          "Naive_ValMin": {
+            "harm_rate": 0.0,
+            "harm_ci95": [
+              0.0,
+              0.018275340355136237
+            ],
+            "switch_rate": 0.0,
+            "mean_pop_delta": 0.0
+          }
+        },
+        "20000": {
+          "HB_LTT": {
+            "harm_rate": 0.0,
+            "harm_ci95": [
+              0.0,
+              0.018275340355136237
+            ],
+            "switch_rate": 0.0,
+            "mean_pop_delta": 0.0
+          },
+          "EB_LTT": {
+            "harm_rate": 0.0,
+            "harm_ci95": [
+              0.0,
+              0.018275340355136237
+            ],
+            "switch_rate": 0.0,
+            "mean_pop_delta": 0.0
+          },
+          "PairedT_LTT": {
+            "harm_rate": 0.0,
+            "harm_ci95": [
+              0.0,
+              0.018275340355136237
+            ],
+            "switch_rate": 0.0,
+            "mean_pop_delta": 0.0
+          },
+          "Naive_ValMin": {
+            "harm_rate": 0.0,
+            "harm_ci95": [
+              0.0,
+              0.018275340355136237
+            ],
+            "switch_rate": 0.0,
+            "mean_pop_delta": 0.0
+          }
+        }
+      }
+    }
+  },
+  "elapsed_sec": 19.28
+}

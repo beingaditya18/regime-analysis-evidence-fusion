@@ -1,0 +1,36 @@
+{
+  "tables_1_2_max_abs_diff": 0.0,
+  "tables_1_2_exact_match": true,
+  "r1_10seed_comparison": {
+    "Naive (sum z/sigma^2)": {
+      "orig_50seed_mean": 0.16362102250265273,
+      "repro_10seed_mean": 0.16702211878765502,
+      "repro_10seed_ci95": 0.023026188069238358
+    },
+    "Minimax (lambda=0)": {
+      "orig_50seed_mean": 0.039654743452810816,
+      "repro_10seed_mean": 0.04034989759322665,
+      "repro_10seed_ci95": 0.007974458680348557
+    },
+    "CMCH (beta=1)": {
+      "orig_50seed_mean": 0.03462275454260621,
+      "repro_10seed_mean": 0.03580184629194007,
+      "repro_10seed_ci95": 0.007476678846642049
+    },
+    "GradedGate": {
+      "orig_50seed_mean": 0.03435814617342238,
+      "repro_10seed_mean": 0.03592973814490715,
+      "repro_10seed_ci95": 0.007292750894738118
+    },
+    "Cautious (Cluster)": {
+      "orig_50seed_mean": 0.022168248343689932,
+      "repro_10seed_mean": 0.023270405977195478,
+      "repro_10seed_ci95": 0.003997985578500426
+    },
+    "LogReg (ClusterFeat)": {
+      "orig_50seed_mean": 0.023602479860841324,
+      "repro_10seed_mean": 0.023633189825165338,
+      "repro_10seed_ci95": 0.004833780213615548
+    }
+  }
+}

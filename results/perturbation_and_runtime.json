@@ -1,0 +1,93 @@
+{
+  "perturbation_s7": {
+    "m": 6,
+    "rho_bar": 0.6,
+    "seed": 202612,
+    "n_trials": 2000,
+    "rows": [
+      {
+        "eps_sigma": 0.05,
+        "gamma_sigma_sq": 1.108033,
+        "n_trials": 2000,
+        "uninflated_violations": 1110,
+        "uninflated_violation_rate": 0.555,
+        "inflated_violations": 0,
+        "inflated_violation_rate": 0.0,
+        "inflated_cp95_upper": 0.0018427397934059897,
+        "max_observed_ratio": 1.107318487421724
+      },
+      {
+        "eps_sigma": 0.1,
+        "gamma_sigma_sq": 1.234568,
+        "n_trials": 2000,
+        "uninflated_violations": 1221,
+        "uninflated_violation_rate": 0.6105,
+        "inflated_violations": 0,
+        "inflated_violation_rate": 0.0,
+        "inflated_cp95_upper": 0.0018427397934059897,
+        "max_observed_ratio": 1.2344370971230898
+      },
+      {
+        "eps_sigma": 0.15,
+        "gamma_sigma_sq": 1.384083,
+        "n_trials": 2000,
+        "uninflated_violations": 1336,
+        "uninflated_violation_rate": 0.668,
+        "inflated_violations": 0,
+        "inflated_violation_rate": 0.0,
+        "inflated_cp95_upper": 0.0018427397934059897,
+        "max_observed_ratio": 1.378898691945117
+      },
+      {
+        "eps_sigma": 0.2,
+        "gamma_sigma_sq": 1.5625,
+        "n_trials": 2000,
+        "uninflated_violations": 1437,
+        "uninflated_violation_rate": 0.7185,
+        "inflated_violations": 0,
+        "inflated_violation_rate": 0.0,
+        "inflated_cp95_upper": 0.0018427397934059897,
+        "max_observed_ratio": 1.5612221879042592
+      }
+    ]
+  },
+  "runtime_kkt": {
+    "environment": {
+      "os": "Linux-6.12.105+-x86_64",
+      "python": "3.11.2",
+      "numpy": "2.1.3",
+      "scipy": "1.15.2",
+      "scikit_learn": "1.9.1"
+    },
+    "timings": {
+      "5": {
+        "n": 5,
+        "n_warmup": 100,
+        "n_timed": 2000,
+        "total_ms": 109.86391599999479,
+        "ms_per_query": 0.054931957999997394
+      },
+      "10": {
+        "n": 10,
+        "n_warmup": 100,
+        "n_timed": 2000,
+        "total_ms": 129.94554700026129,
+        "ms_per_query": 0.06497277350013064
+      },
+      "20": {
+        "n": 20,
+        "n_warmup": 100,
+        "n_timed": 2000,
+        "total_ms": 162.13504699999248,
+        "ms_per_query": 0.08106752349999624
+      },
+      "50": {
+        "n": 50,
+        "n_warmup": 100,
+        "n_timed": 2000,
+        "total_ms": 223.96221100007097,
+        "ms_per_query": 0.11198110550003548
+      }
+    }
+  }
+}

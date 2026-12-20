@@ -1,0 +1,46 @@
+{
+  "H3_C3_Clinical_5_2": {
+    "curr_cmch_9pt": 0.18595334709685432,
+    "const_lambda_bayes": 0.17261864164799276,
+    "data_dep_untuned": 0.17250406929829323,
+    "data_dep_9pt": 0.13870152522108284,
+    "graded_gate_9pt": 0.16816874167933235,
+    "delta_du_vs_curr": -0.013449277798561093,
+    "p_du_vs_curr": 0.00042934994822251736,
+    "delta_d9_vs_curr": -0.04725182187577147,
+    "p_d9_vs_curr": 1.4733814533191422e-07
+  },
+  "H3_C4_SafetyCrit_10_3": {
+    "curr_cmch_9pt": 0.23337119672854315,
+    "const_lambda_bayes": 0.21992978245580214,
+    "data_dep_untuned": 0.2194302966980603,
+    "data_dep_9pt": 0.18137453626113964,
+    "graded_gate_9pt": 0.21935876941151258,
+    "delta_du_vs_curr": -0.013940900030482904,
+    "p_du_vs_curr": 4.4647432318212846e-05,
+    "delta_d9_vs_curr": -0.051996660467403574,
+    "p_d9_vs_curr": 3.6567499769189747e-07
+  },
+  "H4_C3_Clinical_5_2": {
+    "curr_cmch_9pt": 0.1369149689165266,
+    "const_lambda_bayes": 0.12387905955284158,
+    "data_dep_untuned": 0.12612559625202902,
+    "data_dep_9pt": 0.07016351542282592,
+    "graded_gate_9pt": 0.11533226665571213,
+    "delta_du_vs_curr": -0.010789372664497565,
+    "p_du_vs_curr": 7.096954980989521e-09,
+    "delta_d9_vs_curr": -0.06675145349370068,
+    "p_d9_vs_curr": 7.90632200805529e-15
+  },
+  "H4_C4_SafetyCrit_10_3": {
+    "curr_cmch_9pt": 0.16390903397486017,
+    "const_lambda_bayes": 0.15185438342654034,
+    "data_dep_untuned": 0.15264494620353178,
+    "data_dep_9pt": 0.08135411752973229,
+    "graded_gate_9pt": 0.13764420913764436,
+    "delta_du_vs_curr": -0.011264087771328387,
+    "p_du_vs_curr": 3.522998467392995e-06,
+    "delta_d9_vs_curr": -0.0825549164451279,
+    "p_d9_vs_curr": 2.4585683025610277e-13
+  }
+}
