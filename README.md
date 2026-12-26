@@ -1,6 +1,6 @@
 # When Does Dependence-Aware Evidence Fusion Help?
 
-> **A Regime Analysis of Dependence Correction, Conflict Gating, and Credal Decision-Making** (*Information Sciences*, Elsevier — Code, Data & Figure Archive)
+> **A Regime Analysis of Dependence Correction, Conflict Gating, and Credal Decision-Making** 
 
 ## Authors
 - **Aditya Mandloi** *(First & Corresponding Author)* — School of Data Science and Forecasting, Devi Ahilya Vishwavidyalaya (DAVV), Indore, India
