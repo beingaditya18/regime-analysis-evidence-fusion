@@ -7,7 +7,7 @@
 - **Ashok Kumar Gupta** — School of Data Science and Forecasting, Devi Ahilya Vishwavidyalaya (DAVV), Indore, India
 
 ## Overview & Key Empirical Findings
-This repository archives the core evidence-fusion implementation, reproducible benchmark pipelines, unit and theory tests, canonical JSON outputs, and publication figures accompanying our *Information Sciences* submission.
+This repository archives the core evidence-fusion implementation, reproducible benchmark pipelines, unit and theory tests, canonical JSON outputs, and publication figures 
 
 - **Stage-1 dependence correction is the dominant driver under echo correlation**: Lowers controlled-binary AURC from `0.1636` (naive summation) to `0.0397` (`96.1%` of the naive-to-CMCH gain) and prevents asymmetric-loss collapse on VitaminC Wikipedia revision bundles (`1.4017` to `0.5920–0.6516`). Exact 3-stage Shapley attribution reveals strong Stage 1 × Stage 2 substitution (`I_12 ∈ [-0.3024, -0.0733]`).
 - **Classical belief rules and scalar gates match or outperform CMCH under symmetric 0–1 loss and clean detectors**: CMCH achieves the lowest mean AURC in `0/16` clean-detector cells, `0/10` UCI tabular configurations, and `0/8` real-world asymmetric/symmetric summary benchmarks. Across the 64-cell noise map, CMCH's Holm wins drop from `27/64` (GradedGate) to `6/64` (SoftGate, which wins `15/64`) and `0/64` (LearnedGate, which wins `64/64`); raw gate mean AURC is at or below CMCH in `20/64` (GradedGate), `36/64` (SoftGate), and `64/64` (LearnedGate) cells.
